@@ -1,0 +1,41 @@
+/**
+ * TMS Admin Styles
+ * Applied to WP-Admin plugin pages only
+ */
+
+.tms-wrap {
+    font-family: 'Noto Sans Ethiopic', sans-serif;
+}
+
+/* KPI cards in admin */
+.tms-kpi-card {
+    background: #fff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 20px;
+}
+.tms-kpi-label {
+    font-size: 13px;
+    color: #64748b;
+    margin-bottom: 4px;
+}
+.tms-kpi-value {
+    font-size: 28px;
+    font-weight: 700;
+}
+
+/* Inline status save button feedback */
+.tms-save-inline.saved {
+    background: #22c55e !important;
+    color: #fff !important;
+}
+
+/* Table responsive on small screens */
+@media screen and (max-width: 782px) {
+    .tms-wrap table {
+        font-size: 12px;
+    }
+    .tms-wrap select {
+        max-width: 120px;
+    }
+}
